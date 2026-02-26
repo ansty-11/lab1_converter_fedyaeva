@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" prefHeight="502.0" prefWidth="453.0" spacing="20.0"
+      xmlns="http://javafx.com/javafx/17.0.12"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.lab1_converter_fedyaeva.HelloController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+
+    <Label text="Кулинарный конвертор сыпучих продуктов" />
+
+    <Pane prefHeight="336.0" prefWidth="386.0">
+        <children>
+
+            <!-- Продукт -->
+            <Label fx:id="welcomeText" layoutX="65.0" layoutY="14.0"
+                   prefHeight="17.0" prefWidth="54.0" text="Продукт" />
+            <ComboBox fx:id="productComboBox"
+                      layoutX="65.0" layoutY="39.0"
+                      onAction="#onOpenProductComboBox"
+                      prefHeight="25.0" prefWidth="227.0" />
+
+            <!-- Количество + единица ИЗ -->
+            <Label layoutX="65.0" layoutY="84.0" text="Количество" />
+            <TextField fx:id="amountField"
+                       layoutX="65.0" layoutY="109.0"
+                       prefHeight="25.0" prefWidth="64.0"
+                       promptText="0" />
+            <ComboBox fx:id="unitComboBox"
+                      layoutX="138.0" layoutY="109.0"
+                      prefHeight="25.0" prefWidth="154.0" />
+
+            <!-- Единица В -->
+            <Label layoutX="65.0" layoutY="168.0"
+                   prefHeight="17.0" prefWidth="109.0" text="Во что пересчитать" />
+            <ComboBox fx:id="unit2ComboBox"
+                      layoutX="65.0" layoutY="193.0"
+                      prefHeight="25.0" prefWidth="227.0" />
+
+            <!-- Результат -->
+            <Label layoutX="65.0" layoutY="239.0"
+                   prefHeight="17.0" prefWidth="12.0" text="=" />
+            <Label fx:id="otvet"
+                   layoutX="83.0" layoutY="239.0"
+                   prefHeight="17.0" prefWidth="220.0" text="" />
+
+            <!-- Кнопки -->
+            <Button layoutX="217.0" layoutY="275.0"
+                    mnemonicParsing="false"
+                    onAction="#onConvertButtonClick"
+                    text="Перевести" />
+            <Button layoutX="100.0" layoutY="275.0"
+                    mnemonicParsing="false"
+                    onAction="#onClearButtonClick"
+                    text="Очистить поля" />
+
+        </children>
+    </Pane>
+
+</VBox>
